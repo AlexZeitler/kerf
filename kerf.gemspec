@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
   spec.summary = "Vertical slice web framework built on Rails components and Rails Event Store"
   spec.homepage = "https://github.com/AlexZeitler/kerf"
   spec.license = "MIT"
-  spec.required_ruby_version = ">= 3.2.0"
+  spec.required_ruby_version = ">= 3.4.0"
 
   spec.metadata["allowed_push_host"] = "https://rubygems.org"
   spec.metadata["homepage_uri"] = spec.homepage
